@@ -1,11 +1,9 @@
 # Hydro Lodge WordPress Database Files
 
-This repository contains database files associated with the WordPress installation for the broader [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App). It is a technical supporting repository, not a production-ready database or a required part of the companion-app demo.
+This repository contains raw MySQL/MariaDB WordPress database files under `wordpress/`. These are database storage files, not a portable SQL dump or a standalone application. Their use requires a compatible local database setup; the repository does not provide a verified restore procedure.
 
-Before reusing, deploying, or sharing database contents, review them for credentials, personal information, live user data, and other material that should not be public. Never connect these files to a production service without an explicit security and privacy review.
+## Handling
 
-See the [Hydro Lodge project gateway](https://github.com/ysslincofficial/Hydro-Lodge-App) for the overall project status and related components.
+The files include WordPress user and content tables. Before sharing, importing, or deploying them, verify that they contain no real account credentials, personal information, private content, or other data that should not be public. Do not connect this snapshot to a production service without an explicit privacy and security review. Do not treat it as a production backup.
 
-## License
-
-Original Hydro Lodge project materials in this repository are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party software, content, and data remain subject to their own terms.
+For the project mission and component context, see the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/PROJECT_OVERVIEW.md).
