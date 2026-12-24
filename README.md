@@ -1,6 +1,6 @@
 # Hydro Lodge WordPress Database Files
 
-This repository contains structural/demo MySQL/MariaDB WordPress database files under `wordpress/`. The project owner confirms that the repository contains demonstration material and no sensitive contact information. These are database storage files, not a portable SQL dump or a standalone application; the repository does not provide a verified restore procedure.
+This repository contains demonstration MySQL/MariaDB WordPress database storage files under `wordpress/`. They are not a portable SQL dump, standalone application, production database, or verified restorable backup.
 
 This is not a production database or backup. Do not connect it to a production service or treat sample records as real user data.
 
@@ -8,7 +8,7 @@ For the project mission and component context, see the [Hydro Lodge project over
 
 ## What support enables
 
-Support helps maintain clearly documented demonstration data and database structures used in local WordPress development. This repository is not a production database or backup; future work can improve repeatability and documentation.
+Support can help document and make future local-development data easier to reproduce. The files here are demonstration database storage, not a verified SQL export, production database, or restorable backup.
 
 We share what is working, what remains experimental, and what we are working toward.
 
