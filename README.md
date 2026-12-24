@@ -4,7 +4,7 @@ This repository contains structural/demo MySQL/MariaDB WordPress database files 
 
 This is not a production database or backup. Do not connect it to a production service or treat sample records as real user data.
 
-For the project mission and component context, see the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/PROJECT_OVERVIEW.md).
+For the project mission and component context, see the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge).
 
 ## License
 
